@@ -1,0 +1,1 @@
+git clone https://github.com/mantra-outtandy/lab-git-ci.git
